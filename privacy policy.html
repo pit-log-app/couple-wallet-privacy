@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー - Couple Wallet</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    background: #F2F7F4;
+    color: #2D3A32;
+    line-height: 1.8;
+    font-size: 15px;
+  }
+  header {
+    background: #5BAD8A;
+    padding: 40px 24px 32px;
+    text-align: center;
+  }
+  header .heart { font-size: 36px; display: block; margin-bottom: 8px; }
+  header h1 { color: white; font-size: 22px; font-weight: 700; }
+  header p { color: rgba(255,255,255,0.85); font-size: 13px; margin-top: 6px; }
+  .container { max-width: 680px; margin: 0 auto; padding: 32px 20px 60px; }
+  .card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #5BAD8A;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #E8F5EE;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  h2 .num {
+    background: #5BAD8A;
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 10px; color: #2D3A32; }
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 6px; }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  .data-table th {
+    background: #E8F5EE;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+    color: #5BAD8A;
+    border-radius: 4px;
+  }
+  .data-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #F0F0F0;
+    vertical-align: top;
+  }
+  .data-table tr:last-child td { border-bottom: none; }
+  .tag {
+    display: inline-block;
+    background: #E8F5EE;
+    color: #5BAD8A;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  .tag.sensitive { background: #FADDE5; color: #C06080; }
+  .highlight {
+    background: #E8F5EE;
+    border-left: 4px solid #5BAD8A;
+    padding: 12px 16px;
+    border-radius: 0 8px 8px 0;
+    margin: 10px 0;
+    font-size: 14px;
+  }
+  .contact-box {
+    background: #E8F5EE;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    margin-top: 10px;
+  }
+  .contact-box a {
+    color: #5BAD8A;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  footer {
+    text-align: center;
+    color: #999;
+    font-size: 12px;
+    padding: 20px;
+  }
+  .updated {
+    text-align: right;
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="heart">💑</span>
+  <h1>プライバシーポリシー</h1>
+  <p>Couple Wallet</p>
+</header>
+
+<div class="container">
+  <p class="updated">制定日：2026年6月7日</p>
+
+  <div class="card">
+    <p>Fujii Ryosuke（以下「当方」）は、iOS アプリ「Couple Wallet」（以下「本アプリ」）において、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本プライバシーポリシーは、本アプリが収集する情報・利用目的・管理方法について説明します。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>収集する情報</h2>
+    <p>本アプリは、以下の情報を収集・保存します。</p>
+    <table class="data-table">
+      <tr>
+        <th>情報の種類</th>
+        <th>内容</th>
+        <th>区分</th>
+      </tr>
+      <tr>
+        <td>アカウント情報</td>
+        <td>メールアドレス、パスワード（暗号化済み）</td>
+        <td><span class="tag">必須</span></td>
+      </tr>
+      <tr>
+        <td>プロフィール情報</td>
+        <td>名前、性別</td>
+        <td><span class="tag">必須</span></td>
+      </tr>
+      <tr>
+        <td>生理・体調データ</td>
+        <td>生理周期・期間、気分、症状、経血量、基礎体温</td>
+        <td><span class="tag sensitive">要配慮</span></td>
+      </tr>
+      <tr>
+        <td>家計データ</td>
+        <td>支出記録、入金記録、カテゴリ</td>
+        <td><span class="tag">任意</span></td>
+      </tr>
+      <tr>
+        <td>カレンダーデータ</td>
+        <td>デート予定、日時、場所、メモ</td>
+        <td><span class="tag">任意</span></td>
+      </tr>
+    </table>
+    <div class="highlight">
+      生理・体調データは特に機密性の高い情報です。カップル間のみで共有され、第三者には提供しません。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>情報の利用目的</h2>
+    <ul>
+      <li>アプリの機能提供（家計管理・カレンダー・体調記録）</li>
+      <li>カップル間でのデータ共有</li>
+      <li>生理周期・排卵日の予測表示（あくまで目安であり、医学的診断ではありません）</li>
+      <li>プッシュ通知の送信（デートリマインダー・体調記録促進など）</li>
+      <li>アプリの改善・不具合対応</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>データの保存・管理</h2>
+    <p>本アプリのデータは <strong>Supabase</strong>（米国）のクラウドサービスを利用して保存されます。Supabase は SOC2 Type 2 認証を取得しており、データは暗号化された状態で安全に管理されます。</p>
+    <p>カップル間でのデータ共有は招待コードによる認証を経て行われ、第三者がアクセスできない仕組みになっています。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">4</span>第三者への提供</h2>
+    <p>当方は、以下の場合を除き、ユーザーの個人情報を第三者に提供しません。</p>
+    <ul>
+      <li>ユーザー本人の同意がある場合</li>
+      <li>法令に基づき開示が必要な場合</li>
+    </ul>
+    <p>広告目的での情報提供は一切行いません。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>生理予測に関する免責</h2>
+    <div class="highlight">
+      本アプリが表示する生理予測日・排卵予測日・妊娠可能期間は、過去の記録をもとにした統計的な目安です。医学的な診断・避妊・妊活の保証をするものではありません。正確な情報については医療機関にご相談ください。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">6</span>データの削除</h2>
+    <p>ユーザーはいつでも以下の方法でデータの削除を依頼できます。</p>
+    <ul>
+      <li>アプリ内「設定」→「アカウントを削除」から申請</li>
+      <li>下記お問い合わせ先へメールで依頼</li>
+    </ul>
+    <p>削除依頼から <strong>7営業日以内</strong>に、関連するすべてのデータを削除します。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">7</span>プッシュ通知</h2>
+    <p>本アプリはプッシュ通知を送信します。通知はいつでもiOSの設定から無効にできます。収集した通知への反応データを第三者と共有することはありません。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">8</span>お子様のご利用</h2>
+    <p>本アプリは13歳未満の方を対象としていません。13歳未満の方の情報を意図的に収集することはありません。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">9</span>ポリシーの変更</h2>
+    <p>本プライバシーポリシーは予告なく変更される場合があります。重要な変更がある場合はアプリ内またはこのページでお知らせします。</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">10</span>お問い合わせ</h2>
+    <p>個人情報の取り扱いに関するご質問・削除依頼はこちらまで。</p>
+    <div class="contact-box">
+      <p>開発者：Fujii Ryosuke</p>
+      <p style="margin-top:8px"><a href="mailto:pit.log.app@gmail.com">pit.log.app@gmail.com</a></p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 Fujii Ryosuke. All rights reserved.
+</footer>
+
+</body>
+</html>
